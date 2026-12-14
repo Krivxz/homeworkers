@@ -9,8 +9,9 @@
         body {
             font-family: 'Space Grotesk', sans-serif;
             margin: 40px 7%;
-            color: #1e293b;
-            background-color: #f4f7f5;
+            color: #e2e8f0;
+            background: linear-gradient(135deg, #0b1120 0%, #111827 50%, #0f172a 100%);
+            min-height: 100vh;
         }
 
         /* Animated gradient color shift */
@@ -33,10 +34,10 @@
             width: fit-content;
             margin: 45px auto;
             padding: 20px 45px;
-            border: 4px solid #19a65a;
+            border: 3px solid #10b981;
             border-radius: 18px;
-            background: linear-gradient(135deg, #ffffff, #e8f8ef);
-            box-shadow: 0 8px 20px rgba(25, 166, 90, 0.25);
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            box-shadow: 0 0 25px rgba(16, 185, 129, 0.35);
             transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
             cursor: pointer;
             user-select: none;
@@ -45,8 +46,8 @@
         .profile-title-box:hover,
         .profile-title-box:active {
             transform: translateY(-6px) scale(1.05);
-            box-shadow: 0 14px 28px rgba(25, 166, 90, 0.45);
-            border-color: #0d6efd;
+            box-shadow: 0 0 35px rgba(56, 189, 248, 0.6);
+            border-color: #38bdf8;
         }
 
         .profile-title-box h1 {
@@ -55,7 +56,7 @@
             font-size: 2.2rem;
             font-weight: 800;
             text-align: center;
-            background: linear-gradient(270deg, #19a65a, #0d6efd, #ff5722, #19a65a);
+            background: linear-gradient(270deg, #10b981, #38bdf8, #a855f7, #10b981);
             background-size: 300% 300%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -64,9 +65,18 @@
 
         h2 {
             font-family: 'Orbitron', sans-serif;
-            color: #19a65a;
+            color: #38bdf8;
             font-weight: 800;
-            letter-spacing: 1px;
+            letter-spacing: 1.2px;
+            text-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+        }
+
+        .greeting-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #34d399;
+            letter-spacing: 0.6px;
         }
 
         .section {
@@ -74,22 +84,22 @@
             margin-bottom: 40px;
         }
 
-        /* Cool card styling for Favorite Foods & Fruits */
+        /* Cool dark card styling for Favorite Foods & Fruits */
         .info-card {
-            background: linear-gradient(145deg, #ffffff, #f0fdf4);
-            border: 3px solid #19a65a;
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border: 2px solid #10b981;
             border-radius: 18px;
             padding: 22px 30px;
             margin-bottom: 28px;
-            box-shadow: 0 8px 20px rgba(25, 166, 90, 0.15);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
             transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
 
         .info-card:hover,
         .info-card:active {
             transform: translateY(-5px);
-            box-shadow: 0 14px 28px rgba(13, 110, 253, 0.25);
-            border-color: #0d6efd;
+            box-shadow: 0 12px 30px rgba(56, 189, 248, 0.3);
+            border-color: #38bdf8;
         }
 
         .card-title {
@@ -98,7 +108,7 @@
             font-weight: 800;
             margin-top: 0;
             margin-bottom: 14px;
-            background: linear-gradient(90deg, #19a65a, #0d6efd);
+            background: linear-gradient(90deg, #34d399, #38bdf8);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             letter-spacing: 0.8px;
@@ -115,7 +125,7 @@
             font-family: 'Space Grotesk', sans-serif;
             font-size: 1.15rem;
             font-weight: 700;
-            color: #0f5132;
+            color: #cbd5e1;
             padding: 4px 12px;
             border-radius: 10px;
             transition: transform 0.25s ease, color 0.25s ease, background-color 0.25s ease;
@@ -125,21 +135,21 @@
         li:hover,
         li:active {
             transform: translateX(12px) scale(1.02);
-            color: #0d6efd;
-            background-color: rgba(13, 110, 253, 0.08);
+            color: #38bdf8;
+            background-color: rgba(56, 189, 248, 0.12);
         }
 
-        /* Upgraded modern table */
+        /* Upgraded dark modern table */
         table {
             width: 100%;
             border-collapse: separate;
             border-spacing: 0;
             margin-top: 35px;
-            background-color: white;
-            border: 3px solid #19a65a;
+            background-color: #1e293b;
+            border: 2px solid #10b981;
             border-radius: 18px;
             overflow: hidden;
-            box-shadow: 0 10px 25px rgba(25, 166, 90, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
         }
 
         th {
@@ -147,7 +157,7 @@
             font-size: 1.05rem;
             letter-spacing: 1.2px;
             text-transform: uppercase;
-            background: linear-gradient(90deg, #19a65a, #0d9488);
+            background: linear-gradient(90deg, #059669, #0284c7);
             color: white;
             padding: 16px 14px;
             text-align: center;
@@ -158,28 +168,28 @@
             font-size: 1.15rem;
             font-weight: 700;
             padding: 15px 18px;
-            border-top: 1px solid #d1fae5;
-            color: #1e293b;
+            border-top: 1px solid #334155;
+            color: #e2e8f0;
             transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
         }
 
         /* Table row animation on hover/touch */
         tr:hover td,
         tr:active td {
-            background-color: #ecfdf5;
-            color: #0d6efd;
+            background-color: #0f172a;
+            color: #38bdf8;
         }
 
         .subject-name {
             font-family: 'Orbitron', sans-serif;
-            color: #0f766e;
+            color: #34d399;
             letter-spacing: 0.5px;
         }
 
         .score-num {
             font-family: 'Orbitron', sans-serif;
             font-size: 1.2rem;
-            color: #19a65a;
+            color: #38bdf8;
             text-align: center;
         }
 
@@ -201,35 +211,43 @@
         }
 
         .grade-a {
-            background: linear-gradient(135deg, #19a65a, #10b981);
-            box-shadow: 0 4px 10px rgba(25, 166, 90, 0.35);
+            background: linear-gradient(135deg, #10b981, #059669);
+            box-shadow: 0 0 12px rgba(16, 185, 129, 0.5);
         }
 
         .grade-b {
-            background: linear-gradient(135deg, #0d6efd, #3b82f6);
-            box-shadow: 0 4px 10px rgba(13, 110, 253, 0.35);
+            background: linear-gradient(135deg, #38bdf8, #0284c7);
+            box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
         }
 
         .grade-c {
-            background: linear-gradient(135deg, #f59e0b, #f97316);
-            box-shadow: 0 4px 10px rgba(245, 158, 11, 0.35);
+            background: linear-gradient(135deg, #f59e0b, #ea580c);
+            box-shadow: 0 0 12px rgba(245, 158, 11, 0.5);
         }
 
-        /* Picture styling */
-        img {
-            width: 200px;
-            margin-top: 20px;
-            margin-right: 15px;
-            border-radius: 14px;
-            border: 3px solid #19a65a;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        /* Equal sizing for ALL 3 pictures */
+        .photo-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 18px;
         }
 
-        img:hover,
-        img:active {
+        .photo-container img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 16px;
+            border: 3px solid #10b981;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .photo-container img:hover,
+        .photo-container img:active {
             animation: wiggle 0.5s ease-in-out infinite;
-            box-shadow: 0 12px 24px rgba(25, 166, 90, 0.45);
-            border-color: #0d6efd;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.6);
+            border-color: #38bdf8;
             cursor: pointer;
         }
 
@@ -237,54 +255,72 @@
         .video-container {
             display: flex;
             flex-wrap: wrap;
-            align-items: flex-start;
+            align-items: center;
             gap: 20px;
         }
 
-        /* Video & YouTube iframe styling */
-        video, iframe {
+        /* Equal sizing for ALL videos & YouTube iframes */
+        .video-container video,
+        .video-container iframe {
+            width: 260px;
+            height: 460px;
             max-width: 100%;
-            border-radius: 14px;
-            border: 3px solid #19a65a;
+            object-fit: cover;
+            background-color: #000;
+            border-radius: 16px;
+            border: 3px solid #10b981;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
             transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
 
-        video:hover, video:active,
-        iframe:hover, iframe:active {
+        .video-container video:hover,
+        .video-container video:active,
+        .video-container iframe:hover,
+        .video-container iframe:active {
             transform: translateY(-8px) scale(1.04);
-            box-shadow: 0 14px 28px rgba(13, 110, 253, 0.35);
-            border-color: #0d6efd;
+            box-shadow: 0 0 28px rgba(56, 189, 248, 0.6);
+            border-color: #38bdf8;
         }
     </style>
 </head>
 
 <body>
-    <div class="section">
-        <p>Insert photo here wsp cuh</p>
-
-        <img src="myphoto.jpg" alt="My Picture">
-        <img src="myphoto.webp" alt="My Picture">
-        <img src="myphotoo.webp" alt="My Picture">
-    </div>
-
-    <h2>My Videos</h2>
+    <!-- Videos placed at the very top -->
+    <h2>Memes of The Year</h2>
 
     <div class="video-container">
-        <!-- Your existing MP4 video -->
-        <video width="400" controls>
+        <!-- Video 1: Local MP4 video -->
+        <video controls>
             <source src="kruprovot.mp4" type="video/mp4">
             Your browser does not support video.
         </video>
 
-        <!-- Embedded YouTube Short -->
+        <!-- Video 2: YouTube Short 1 -->
         <iframe 
-            width="260" 
-            height="460" 
             src="https://www.youtube.com/embed/yIeVHKF8Hz4" 
             title="Jame Sok's Funniest Moments" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
             allowfullscreen>
         </iframe>
+
+        <!-- Video 3: YouTube Short 2 -->
+        <iframe 
+            src="https://www.youtube.com/embed/KusuQZTxJPw" 
+            title="Jane sok meme core" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Equal-sized Photos Section -->
+    <div class="section">
+        <p class="greeting-text">Insert photo here wsp miss and mister</p>
+
+        <div class="photo-container">
+            <img src="myphoto.jpg" alt="My Picture">
+            <img src="myphoto.webp" alt="My Picture">
+            <img src="myphotoo.webp" alt="My Picture">
+        </div>
     </div>
 
     <!-- Border and Box strictly around "MISTER ERY MISTER" -->
